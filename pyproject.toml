@@ -1,0 +1,15 @@
+[project]
+name = "krea2-scanline"
+description = "Krea 2 scanline attention: every DiT block head uses a scanline block mask (global text prefix, image tokens attend +/- window//2 latent rows) via flex_attention. Pair with the scanline-distilled Krea 2 LoRA."
+version = "1.0.0"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/lodestone-rock/krea2-scanline"
+
+[tool.comfy]
+PublisherId = "lodestone-rock"
+DisplayName = "Krea 2 Scanline Attention"
+requires-comfyui = ">=0.32.0"
